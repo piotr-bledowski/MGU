@@ -4,3 +4,9 @@ ProjectSettings/
 Temp/
 data/
 *.onnx
+!lab2/mgu_lab2/Assets/Resources/NNModels/
+!lab2/mgu_lab2/Assets/Resources/NNModels/*.onnx
+.venv/
+venv/
+env/
+.env
